@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: #081b31;
+    color: #fff;
+    font-size: 3rem;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.choice {
+    height: 10rem;
+    width: 10rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    height: 9rem;
+    width: 9rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.choice:hover {
+    background-color: yellow;
+    cursor: pointer;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    font-size: 2rem;
+    margin-top: 3rem;
+}
+
+#user-score, #comp-score {
+    font-size: 5rem;
+    color: rgb(189, 19, 87);
+}
+
+#user-txt, #comp-txt {
+    color: rgb(162, 14, 216);
+    font-weight: bold;
+}
+
+#msg {
+    display: inline;
+    background-color: #081b31;
+    font-size: 2rem;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 1rem;
+    
+}
+
+.msg-container {
+    margin-top: 2rem;
+}
+
+.versus {
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+    color: #0a0364;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.7rem;
+    font-weight: bold;
+    /* border: 0.3rem solid #fa048b; */
+    /* background-color: rgb(15,27,45) ; --> colour composition as h1 bg color*/
+    /* background-color: rgb(255, 255, 120); */
+}
+
+.mode {
+    width: 8rem;
+    height: 2.5rem;
+    border: 0.2rem solid blue;
+    border-radius: 50px;
+    margin-top: 0.5rem;
+    color: black;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.mode-align {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-right: 3rem;
+}
+
+
+
+
+
+
+/* chatgpt generated code starts for toggle button*/
+
+/* .switch {
+    position: relative;
+    display: block;
+    margin-left: 0px;
+    margin-right: 20px;
+    width: 60px;
+    height: 30px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #ccc;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    left: 3px;
+    top: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+input:checked + .slider::before {
+    transform: translateX(30px);
+} */
+
+/* code ends */
